@@ -8,19 +8,19 @@ function App() {
       id: 1,
       name: "Laptop",
       price: 50000,
-      image: ""
+      image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
     },
     {
       id: 2,
       name: "Headphones",
       price: 2000,
-      image: ""
+      image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
     },
     {
   id: 3,
   name: "Smart Watch",
   price: 3000,
-  image: ""
+  image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
 }
   ];
 
